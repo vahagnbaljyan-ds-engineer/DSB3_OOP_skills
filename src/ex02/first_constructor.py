@@ -1,12 +1,10 @@
 # Применение  конструктора
-# python3 first_constructor.py ../ex00/data.csv
+# python3 ./ex02/first_constructor.py ./ex00/data.csv
 import sys
-import os
 
 class Research:
     def __init__(self, file_path):
         self.file_path = file_path
-        pass
     
     def file_reader(self):
         with open(self.file_path, 'r') as f:
@@ -18,7 +16,7 @@ class Research:
                 line = line.strip()
                 if line not in ["0,1", "1,0"]:
                     raise ValueError("Неверный формат данных")
-        return ''.join(lines)
+            return ''.join(lines)
 
 if __name__ == '__main__':
     if len(sys.argv) != 2:
