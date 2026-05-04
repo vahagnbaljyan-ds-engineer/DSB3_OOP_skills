@@ -5,8 +5,10 @@ import requests
 # чтобы получить токен бота и chat_id
 import config
 
+print("analytics.py загружен")
+
 logging.basicConfig(
-    filename='analytics.log',    # в какой файл писать
+    filename='./ex06/analytics.log',    # в какой файл писать
     level=logging.INFO,          # какие сообщения записывать (INFO и выше)
     format='%(asctime)s %(message)s',  # формат: дата-время сообщение
     datefmt='%Y-%m-%d %H:%M:%S'        # формат даты и времени

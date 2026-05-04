@@ -1,4 +1,4 @@
-# python3 ./ex05/make_report.py ./ex00/data.csv
+# python3 ./ex06/make_report.py ./ex00/data.csv
 import sys
 import config
 from analytics import Research
