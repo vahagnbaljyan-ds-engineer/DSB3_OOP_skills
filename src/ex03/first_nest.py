@@ -40,8 +40,8 @@ class Research:
         @staticmethod
         def fractions(heads, tails):
             total = heads + tails
-            heads_percent = round(heads / total,4)
-            tails_percent = round(tails / total,4)
+            tails_percent = tails / total
+            heads_percent = heads / total
             return heads_percent, tails_percent
 
 if __name__ == '__main__':
@@ -54,4 +54,4 @@ if __name__ == '__main__':
         heads, tails  = Research.Calculations.counts(data)
         print(f"{heads} {tails}")
         heads_percent, tails_percent = Research.Calculations.fractions(heads, tails)
-        print(f"{heads_percent} {tails_percent}")
+        print(f"{heads_percent:.4f} {tails_percent:.4f}")
