@@ -1,17 +1,15 @@
 from random import randint
 import logging
-# для отправки HTTP-запросов в Telegram
 import requests
-# чтобы получить токен бота и chat_id
 import config
 
 print("analytics.py загружен")
 
 logging.basicConfig(
-    filename='./ex06/analytics.log',    # в какой файл писать
-    level=logging.INFO,          # какие сообщения записывать (INFO и выше)
-    format='%(asctime)s %(message)s',  # формат: дата-время сообщение
-    datefmt='%Y-%m-%d %H:%M:%S'        # формат даты и времени
+    filename='./ex06/analytics.log',
+    level=logging.INFO,
+    format='%(asctime)s %(message)s',
+    datefmt='%Y-%m-%d %H:%M:%S'
 )
 
 class Research:
@@ -97,7 +95,7 @@ class Research:
 
         def save_file(self, data, filename, extension='txt'):
             logging.info("save_file: начало")
-            full_filename = f"./ex05/{filename}.{extension}"
+            full_filename = f"./ex06/{filename}.{extension}"
             with open(full_filename, 'w') as f:
                 f.write(str(data))
             logging.info(f"save_file: завершён, сохранён файл {full_filename}")

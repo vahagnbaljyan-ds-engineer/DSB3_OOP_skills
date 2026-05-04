@@ -24,7 +24,6 @@ def main():
     last = analytics.predict_last()
     print(last)
     
-    # Сохраняем отчёт
     report = config.REPORT.format(
         total=heads+tails,
         heads=heads,
